@@ -1,4 +1,5 @@
 
+using Content.Shared._BSD.CompoundStructures.OtherDataTypes;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared._BSD.CompoundStructures.Components;
@@ -22,5 +23,7 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
     public HashSet<string> PermittedPatternTypes = new();
     [DataField]
     public bool PermitPatternOverlap = false;
+    [DataField]
+    public HashSet<Pattern>? Patterns = new();
     #endregion
 }
