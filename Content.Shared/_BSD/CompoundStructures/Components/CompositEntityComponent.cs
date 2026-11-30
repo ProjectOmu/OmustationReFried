@@ -14,4 +14,6 @@ public sealed partial class CompoundStructureCompositEntityComponent : Component
     public bool PermitMultiClaimingLocalOverride = false;
     [DataField]
     public HashSet<string> CompositTypes = new();
+    [DataField]
+    public HashSet<Pattern> ConnectedPatterns;
 }

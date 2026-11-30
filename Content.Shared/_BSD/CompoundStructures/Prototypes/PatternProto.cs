@@ -10,12 +10,7 @@ public sealed partial class PatternPrototype : IPrototype
     public string ID { get; private set; } = string.Empty;
     [DataField(required: true)]
     public ProtoId<CompositTypePrototype> OriginType;
+    //This is in relation to the origin aka 0|0 is the origin pos
     [DataField]
-    public Dictionary<HashSet<ProtoId<CompositTypePrototype>>, string> TypeToSymbolDict;
-    [DataField]
-    public string AnySymbol = "A";
-    [DataField]
-    public string EmptySymbol = "-";
-    [DataField]
-    public List<List<string>> Pattern;
+    public Dictionary<HashSet<ProtoId<CompositTypePrototype>>, Vector2i> PatternDef;
 }

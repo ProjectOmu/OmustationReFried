@@ -1,5 +1,7 @@
 
+using System.Collections;
 using Content.Shared._BSD.CompoundStructures.OtherDataTypes;
+using Content.Shared._BSD.CompoundStructures.Prototypes;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared._BSD.CompoundStructures.Components;
@@ -9,12 +11,15 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
 {
     #region Data saving
     [DataField]
-    public Dictionary<string, EntityUid> EntityDic = new();//todo replace sting with protoid later
+    public Dictionary<ProtoId<CompositTypePrototype>, EntityUid> EntityDic = new();//todo replace sting with protoid later
     // <summary>
     /// saves a instance of all active patterns of a given type and the related ajacency (protote? entity? datastruct?)
     /// </summary>
     [DataField]
-    public Dictionary<string, HashSet<int>> PatternDic = new();
+    public Dictionary<ProtoId<PatternPrototype>, HashSet<Pattern>> PatternDic = new();
+
+    public Dictionary<ProtoId<CompositTypePrototype>, int> DynamicLinkOfCompositStructTypeToBitmapPos = new();
+    public List<List<BitArray>> InternalMapOfExistance = new();
     #endregion
     #region Structure configuration
     [DataField]
@@ -23,7 +28,5 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
     public HashSet<string> PermittedPatternTypes = new();
     [DataField]
     public bool PermitPatternOverlap = false;
-    [DataField]
-    public HashSet<Pattern>? Patterns = new();
     #endregion
 }
