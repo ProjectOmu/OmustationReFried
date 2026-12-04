@@ -18,8 +18,9 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
     [DataField]
     public Dictionary<ProtoId<PatternPrototype>, HashSet<Pattern>> PatternDic = new();
 
-    public Dictionary<ProtoId<CompositTypePrototype>, int> DynamicLinkOfCompositStructTypeToBitmapPos = new();
+    public Dictionary<ProtoId<CompositTypePrototype>, int> DynamicLinkOfCompositStructTypeToBitarrayPos = new();
     public List<List<BitArray>> InternalMapOfExistance = new();
+    public Vector2d RelativeWorldPos = new();
     #endregion
     #region Structure configuration
     [DataField]
@@ -29,4 +30,9 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
     [DataField]
     public bool PermitPatternOverlap = false;
     #endregion
+    /// <summary>
+    /// Most machines will perpetually operate in superposition mode but the mode exists mostly in case we loose structural cohesion and in future it may become relavent
+    /// </summary>
+    [DataField]
+    public bool ActiveSuperposition = false;
 }

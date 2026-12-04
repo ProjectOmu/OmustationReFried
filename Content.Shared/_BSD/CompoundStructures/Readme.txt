@@ -1,3 +1,3 @@
 Compund structues have "2 modes":
 - in superposition, there sub components are treated as ONE structure and components are ignored the machine operates in this stance, systems should avoid updates INTO sub parts of the entire strcture while it is in superposition -> StartSuperpositionFormationEvent -> FinishedSuperpositionFormationEvent
-- out of superposition, the controll entity does no longer exist all data gets written into sub components, thsi is the responcibility of the related systems -> StartSuperpositionDecompositionEvent -> FinishedSuperpositionDecompositionEvent
+- out of superposition, the controll entity does no longer SHOULD operate all data should be written into sub components, thsi is the responcibility of the related systems -> StartSuperpositionDecompositionEvent -> FinishedSuperpositionDecompositionEvent
