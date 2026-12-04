@@ -48,8 +48,9 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
         }
         if (changeInReferencePos)
         {
-            
+            controlEnt.Comp.InternalMapOfExistance = UpdateMapChangeInWorldReference(controlEnt.Comp.InternalMapOfExistance, deltaX, deltaY);
         }
+        //now write the new data into its location
 
         return;
     }
@@ -62,7 +63,6 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
             foreach (var bitarrayIterator in outerlist)
             {
                 BitArray newElement = new(newLengthOfBitarray);
-                newElement.SetAll(false);
                 if (bitarrayIterator == null) continue;//if this happens are have a issue anyway...
                 for (int counter = 0; counter <= bitarrayIterator.Count - 1; counter++)
                 {
@@ -74,9 +74,21 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
         }
         return returnValue;
     }
-    private List<List<BitArray>> UpdateBitarrayChangeInWorldReference(List<List<BitArray>> input, int deltaX, int deltaY)
+    private List<List<BitArray>> UpdateMapChangeInWorldReference(List<List<BitArray>> input, int deltaX, int deltaY)
     {
         List<List<BitArray>> returnValue = new();
+        if (input == null || input[0] == null || input[0][0] == null) return returnValue;
+        for (int outerListIterator = 0; outerListIterator <= input.Count - deltaY; outerListIterator++)
+        {
+            for (int innerListIterator = 0; outerListIterator <= input[outerListIterator].Count - deltaX; innerListIterator++)
+            {
+                if (input[outerListIterator - deltaY][innerListIterator - deltaX] == null)
+                {
+                    returnValue[outerListIterator][innerListIterator] = new(input[0][0].Count);//DANGER ZONE, if we somehow have no 0 0 declared we could run into issues
+                }
+                returnValue[outerListIterator][innerListIterator] = input[outerListIterator - deltaY][innerListIterator - deltaX];
+            }
+        }
         return returnValue;
     }
     public void RemoveCompositFromControll()
