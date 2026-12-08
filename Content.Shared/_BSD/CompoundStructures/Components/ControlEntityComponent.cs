@@ -11,7 +11,7 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
 {
     #region Data saving
     [DataField]
-    public Dictionary<ProtoId<CompositTypePrototype>, EntityUid> EntityDic = new();//todo replace sting with protoid later
+    public Dictionary<ProtoId<CompositTypePrototype>, EntityUid> EntityDic = new();
     // <summary>
     /// saves a instance of all active patterns of a given type and the related ajacency (protote? entity? datastruct?)
     /// </summary>
@@ -20,6 +20,7 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
 
     public Dictionary<ProtoId<CompositTypePrototype>, int> DynamicLinkOfCompositStructTypeToBitarrayPos = new();
     public List<List<BitArray>> InternalMapOfExistance = new();
+    public List<List<EntityUid?>> InternalMapOfExistanceEntityUids = new();
     public Vector2d RelativeWorldPos = new();
     #endregion
     #region Structure configuration

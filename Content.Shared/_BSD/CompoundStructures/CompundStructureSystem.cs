@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Diagnostics.Metrics;
+using System.Linq;
 using Content.Shared._BSD.CompoundStructures.Components;
 using Content.Shared._BSD.CompoundStructures.OtherDataTypes;
 using Content.Shared._BSD.CompoundStructures.Prototypes;
@@ -49,6 +50,7 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
         if (changeInReferencePos)
         {
             controlEnt.Comp.InternalMapOfExistance = UpdateMapChangeInWorldReference(controlEnt.Comp.InternalMapOfExistance, deltaX, deltaY);
+            controlEnt.Comp.InternalMapOfExistanceEntityUids = UpdateMapChangeInWorldReferenceUidMap(controlEnt.Comp.InternalMapOfExistanceEntityUids, deltaX, deltaY);
         }
         //now write the new data into its location
 
@@ -82,10 +84,24 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
         {
             for (int innerListIterator = 0; outerListIterator <= input[outerListIterator].Count - deltaX; innerListIterator++)
             {
-                if (input[outerListIterator - deltaY][innerListIterator - deltaX] == null)
-                {
-                    returnValue[outerListIterator][innerListIterator] = new(input[0][0].Count);//DANGER ZONE, if we somehow have no 0 0 declared we could run into issues
-                }
+                returnValue[outerListIterator][innerListIterator] = new(input[0][0].Count);//DANGER ZONE, if we somehow have no 0 0 declared we could run into issues
+                if (input.Count < outerListIterator - deltaY || 0 > outerListIterator - deltaY) continue;
+                if (input[outerListIterator - deltaY].Count < innerListIterator - deltaX || 0 > innerListIterator - deltaX) continue;
+                returnValue[outerListIterator][innerListIterator] = input[outerListIterator - deltaY][innerListIterator - deltaX];
+            }
+        }
+        return returnValue;
+    }
+    private List<List<EntityUid?>> UpdateMapChangeInWorldReferenceUidMap(List<List<EntityUid?>> input, int deltaX, int deltaY)
+    {
+        List<List<EntityUid?>> returnValue = new();
+        for (int outerListIterator = 0; outerListIterator <= input.Count - deltaY; outerListIterator++)
+        {
+            for (int innerListIterator = 0; outerListIterator <= input[outerListIterator].Count - deltaX; innerListIterator++)
+            {
+                returnValue[outerListIterator][innerListIterator] = null;
+                if (input.Count < outerListIterator - deltaY || 0 > outerListIterator - deltaY) continue;
+                if (input[outerListIterator - deltaY].Count < innerListIterator - deltaX || 0 > innerListIterator - deltaX) continue;
                 returnValue[outerListIterator][innerListIterator] = input[outerListIterator - deltaY][innerListIterator - deltaX];
             }
         }
