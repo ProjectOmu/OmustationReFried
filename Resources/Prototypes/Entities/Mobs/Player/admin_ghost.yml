@@ -114,6 +114,18 @@
   - type: GluedImmune
   - type: LubedImmune
   - type: ShowNewPlayerIcon
+  - type: ShowCriminalRecordIcons # Omu start, give aghosts more hud
+  - type: ShowJobIcons
+  - type: ShowMindShieldIcons
+  - type: ShowSyndicateIcons
+  - type: ShowHealthBars
+    damageContainers:
+    - Biological
+    - Inorganic
+    - Silicon
+    - SiliconRadiation
+    - InorganicMetaphysical
+  - type: ShowHealthIcon # omu end
 
 - type: entity
   abstract: true
