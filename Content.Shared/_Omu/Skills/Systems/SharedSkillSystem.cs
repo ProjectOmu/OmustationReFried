@@ -2,6 +2,7 @@
 
 using System.Linq;
 using Content.Shared._Omu.Skills.Components;
+using Content.Shared._Omu.DoAfter;
 using Content.Shared._Omu.Skills;
 using Content.Shared.Examine;
 using Content.Shared.Hands.EntitySystems;
@@ -59,7 +60,7 @@ public abstract partial class SharedSkillSystem : EntitySystem
 
     private void OnGunRefreshModifiers(Entity<SkillSpreadComponent> ent, ref GunRefreshModifiersEvent args)
     {
-        if (args.Gun.Comp.Holder is not { } holder || !MindSystem.TryGetMind(holder, out var mind, out _))
+        if (args.Gun.Comp.Holder is not { } holder || !MindSystem.TryGetMind(holder, out var mind, out _))//TODO get holder of item
             return;
 
         var spread = GetModifier(ent.Comp.Modifiers, GetLevel(mind, ent.Comp.Skills))

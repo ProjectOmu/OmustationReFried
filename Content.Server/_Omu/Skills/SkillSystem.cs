@@ -5,7 +5,7 @@ using System.Text;
 using Content.Shared._Omu.Skills.Components;
 using Content.Shared._Omu.Skills.Prototypes;
 using Content.Shared._Omu.Skills.Systems;
-using Content.Server.Antag;
+using Content.Shared.Antag;
 using Content.Shared._Omu.Skills;
 using Content.Shared.Damage.Components;
 using Content.Shared.Examine;
@@ -69,7 +69,7 @@ public sealed partial class SkillSystem : SharedSkillSystem
         holder.Departments = new(jobSkills.Departments);
         holder.Commands = new(jobSkills.Commands);
 
-        if (TryComp<HumanoidAppearanceComponent>(ev.Mind.OwnedEntity, out var humanoid)
+        if (TryComp<HumanoidProfileComponent>(ev.Mind.OwnedEntity, out var humanoid)
             && PrototypeManager.EnumeratePrototypes<SkillSpeciesPrototype>()
                 .FirstOrDefault(proto => proto.Species.Contains(humanoid.Species)) is { } species)
         {
