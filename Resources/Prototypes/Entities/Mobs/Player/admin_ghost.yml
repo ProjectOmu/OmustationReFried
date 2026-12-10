@@ -125,7 +125,7 @@
     - Silicon
     - SiliconRadiation
     - InorganicMetaphysical
-  - type: ShowHealthIcon # omu end
+  - type: ShowHealthIcons # omu end
 
 - type: entity
   abstract: true
