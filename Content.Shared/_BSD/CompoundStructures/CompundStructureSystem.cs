@@ -53,6 +53,9 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
             controlEnt.Comp.InternalMapOfExistanceEntityUids = UpdateMapChangeInWorldReferenceUidMap(controlEnt.Comp.InternalMapOfExistanceEntityUids, deltaX, deltaY);
         }
         //now write the new data into its location
+        Vector2i internalPos = new((int)(transformComp.Coordinates.X - controlEnt.Comp.RelativeWorldPos.X), (int)(transformComp.Coordinates.Y - controlEnt.Comp.RelativeWorldPos.Y));
+        controlEnt.Comp.InternalMapOfExistanceEntityUids[internalPos.Y][internalPos.X] = ent.Owner;
+        controlEnt.Comp.InternalMapOfExistance[internalPos.Y][internalPos.X] = GenerateBitArray(ent, controlEnt.Comp.DynamicLinkOfCompositStructTypeToBitarrayPos);
 
         return;
     }
@@ -92,6 +95,13 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
         }
         return returnValue;
     }
+    /// <summary>
+    /// 
+    /// </summary>
+    /// <param name="input"></param>
+    /// <param name="deltaX">negative for a expanding grid</param>
+    /// <param name="deltaY">negative for a expanding grid</param>
+    /// <returns></returns>
     private List<List<EntityUid?>> UpdateMapChangeInWorldReferenceUidMap(List<List<EntityUid?>> input, int deltaX, int deltaY)
     {
         List<List<EntityUid?>> returnValue = new();
@@ -107,6 +117,25 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
         }
         return returnValue;
     }
+    /// <summary>
+    /// Generats the bit array based on a given dictonary, sets all values as followes:
+    ///  if the type matches between the dict and the comps composit types it will take the value of the dict and set that position to true
+    /// </summary>
+    /// <param name="comp"></param>
+    /// <param name="dict"></param>
+    /// <returns></returns>
+    private BitArray GenerateBitArray(CompoundStructureCompositEntityComponent comp, Dictionary<ProtoId<CompositTypePrototype>, int> dict)
+    {
+        BitArray returnValue = new(dict.Count);
+        foreach (var type in comp.CompositTypes)
+        {
+            if (dict.ContainsKey(type))
+            {
+                returnValue[dict[type]] = true;
+            }
+        }
+        return returnValue;
+    }
     public void RemoveCompositFromControll()
     {
         return;
@@ -115,8 +144,32 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
     {
         return;
     }
-    public void UnifyStructures()
+    public void UnifyStructures(Entity<CompoundStructureControlEntityComponent> controlEntPersistant, Entity<CompoundStructureControlEntityComponent> controlEntSlatedForDeletion)
     {
+        bool changeInBitarray = false;
+        foreach (var types in controlEntSlatedForDeletion.Comp.DynamicLinkOfCompositStructTypeToBitarrayPos)
+        {
+            if (controlEntPersistant.Comp.DynamicLinkOfCompositStructTypeToBitarrayPos.ContainsKey(types.Key)) continue;
+            changeInBitarray = true;
+            controlEntPersistant.Comp.DynamicLinkOfCompositStructTypeToBitarrayPos.Add(types.Key, controlEntPersistant.Comp.DynamicLinkOfCompositStructTypeToBitarrayPos.Count);
+        }
+        if (changeInBitarray)
+        {
+            controlEntPersistant.Comp.InternalMapOfExistance = UpdateBitarryChangeInBitArrayLength(controlEntPersistant.Comp.InternalMapOfExistance, controlEntPersistant.Comp.DynamicLinkOfCompositStructTypeToBitarrayPos.Count);
+        }
+        bool changeInReferencePos = false;
+        int deltaX = 0;
+        int deltaY = 0;
+        if (controlEntPersistant.Comp.RelativeWorldPos.X != controlEntSlatedForDeletion.Comp.RelativeWorldPos.X || controlEntPersistant.Comp.RelativeWorldPos.Y != controlEntSlatedForDeletion.Comp.RelativeWorldPos.Y)
+        {
+            changeInReferencePos = true;
+
+        }
+        if (changeInReferencePos)
+        {
+            controlEntPersistant.Comp.InternalMapOfExistance = UpdateMapChangeInWorldReference(controlEntPersistant.Comp.InternalMapOfExistance, deltaX, deltaY);
+            controlEntPersistant.Comp.InternalMapOfExistanceEntityUids = UpdateMapChangeInWorldReferenceUidMap(controlEntPersistant.Comp.InternalMapOfExistanceEntityUids, deltaX, deltaY);
+        }
         return;
     }
     public void EnableStructureSuperposition()

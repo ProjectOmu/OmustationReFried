@@ -21,6 +21,7 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
     public Dictionary<ProtoId<CompositTypePrototype>, int> DynamicLinkOfCompositStructTypeToBitarrayPos = new();
     public List<List<BitArray>> InternalMapOfExistance = new();
     public List<List<EntityUid?>> InternalMapOfExistanceEntityUids = new();
+    public Vector2i InternalMapOfExistanceDimentions = new(0, 0);//by default we dont have a map
     public Vector2d RelativeWorldPos = new();
     #endregion
     #region Structure configuration
