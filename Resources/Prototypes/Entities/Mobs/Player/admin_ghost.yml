@@ -123,8 +123,6 @@
     - Biological
     - Inorganic
     - Silicon
-    - SiliconRadiation
-    - InorganicMetaphysical
   - type: ShowHealthIcons # omu end
 
 - type: entity
