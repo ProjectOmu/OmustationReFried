@@ -160,16 +160,14 @@ public sealed partial class SharedCompoundStructureSystem : EntitySystem
         bool changeInReferencePos = false;
         int deltaX = 0;
         int deltaY = 0;
-        if (controlEntPersistant.Comp.RelativeWorldPos.X != controlEntSlatedForDeletion.Comp.RelativeWorldPos.X || controlEntPersistant.Comp.RelativeWorldPos.Y != controlEntSlatedForDeletion.Comp.RelativeWorldPos.Y)
-        {
-            changeInReferencePos = true;
-
-        }
+        int deltaXdim = 0;//always greater 0?
+        int deltaYdim = 0;
         if (changeInReferencePos)
         {
             controlEntPersistant.Comp.InternalMapOfExistance = UpdateMapChangeInWorldReference(controlEntPersistant.Comp.InternalMapOfExistance, deltaX, deltaY);
             controlEntPersistant.Comp.InternalMapOfExistanceEntityUids = UpdateMapChangeInWorldReferenceUidMap(controlEntPersistant.Comp.InternalMapOfExistanceEntityUids, deltaX, deltaY);
         }
+        //Now that we can acomidate the new size of the structure we shall combine them
         return;
     }
     public void EnableStructureSuperposition()
