@@ -1,15 +1,15 @@
 ## Central Command
 job-name-centcomm-direggtor = CentComm Direggtor
-#CC>Standard
+#CC-Standard
 job-name-nct = Nanotrasen Career Trainer
 job-name-centcomm-intern = CentComm Intern
 job-name-exec-intern = Executive Intern
 job-name-centcomm-inspector = Inspector
 job-name-judicial-affairs = Judicial Affairs
 job-name-centcomm-hop = Crew Operations
-#CC>Internal Affairs
+#CC-Internal Affairs
 job-name-internal-affairs = Internal Affairs
-#CC>Armed
+#CC-Armed
 job-name-iarn = IARN Captain
 job-name-custodii = Custodii Vitellus
 job-name-nanotrasen-spectre = Spectre Agent
@@ -34,17 +34,17 @@ job-name-bioscientist = Bioscientist
 job-name-surgeon = Surgeon
 ## Production
 job-name-oldhand = Old Hand
-#P>Manufacturing
+#P-Manufacturing
 job-name-factorytechnician = Factory Technician
 job-name-mailtechnician = Mail Technician
 job-name-assistanttechnician = Assistant Technician
-#P>Dockyard
+#P-Dockyard
 job-name-dm = Dockmaster
 job-name-awayteam = Away Team
 job-name-shipbreaker = Shipbreaker
 job-name-dockhand = Dockhand
 job-name-dockassistant = Dock Assistant
-#P>Facilities
+#P-Facilities
 job-name-reactorengineer = Reactor Engineer
 job-name-atmosphericsengineer = Atmospherics Engineer
 job-name-facilitiesengineer = Facilities Engineer
@@ -60,9 +60,9 @@ job-name-securityclown = Security Clown
 ## Service
 job-name-headservant = Head Servant
 job-name-serviceassistant = Service Assistant
-#S>Hospitality
+#S-Hospitality
 job-name-ceremonialist = Ceremonialist
-#S>Entertainment
+#S-Entertainment
 job-name-radiohost = Radio Host
 job-name-playwright = Playwright
 job-name-partymaker = Party Maker

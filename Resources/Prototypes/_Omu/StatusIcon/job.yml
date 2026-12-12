@@ -7,7 +7,7 @@
     state: Direggtor
   jobName: job-name-centcomm-direggtor
   allowSelection: false
-#CC>Standard
+#CC-Standard
 - type: jobIcon
   parent: JobIcon
   id: JobIconNanotrasenCareerTrainer
@@ -71,7 +71,7 @@
     sprite: *icon-rsi
     state: CentcommMiddleFinger
   allowSelection: false
-#CC>Internal Affairs
+#CC-Internal Affairs
 - type: jobIcon
   parent: JobIcon
   id: JobIconCentcommIAEye
@@ -95,7 +95,7 @@
     sprite: *icon-rsi
     state: IA_Text
   jobName: job-name-internal-affairs
-#CC>Armed
+#CC-Armed
 - type: jobIcon
   parent: JobIcon
   id: JobIconHECU
@@ -235,7 +235,7 @@
     sprite: *icon-rsi
     state: OldHand
   jobName: job-name-oldhand
-#P>Manufacturing
+#P-Manufacturing
 - type: jobIcon
   parent: JobIcon
   id: JobIconOmuQuarterMaster
@@ -268,7 +268,7 @@
     sprite: *icon-rsi
     state: AssistantTechnician
   jobName: job-name-assistanttechnician
-#P>Dockyard
+#P-Dockyard
 - type: jobIcon
   parent: JobIcon
   id: JobIconDockmaster
@@ -308,7 +308,7 @@
     sprite: *icon-rsi
     state: DockAssistant
   jobName: job-name-dockassistant
-#P>Facilities
+#P-Facilities
 - type: jobIcon
   parent: JobIcon
   id: JobIconOmuChiefEngineer
@@ -373,7 +373,7 @@
     sprite: *icon-rsi
     state: HeadServant
   jobName: job-name-headservant
-#S>Entertainment
+#S-Entertainment
 - type: jobIcon
   parent: JobIcon
   id: JobIconRadioHost
