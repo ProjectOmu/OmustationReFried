@@ -1,0 +1,408 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "All icons by DuskTheSnep unless stated otherwise, with inspiration taken from paradise, funkystation, /tg/station, /vg/station, yogstation, skyrat, cev-eris, foundation-19, and sojourn 13. | ",
+    "size": {
+        "x": 8,
+        "y": 8
+    },
+    "states": [
+        {
+            "name": "Admin"
+        },
+        {
+            "name": "AtmosphericTechnician"
+        },
+        {
+            "name": "Bartender"
+        },
+        {
+            "name": "Borg"
+        },
+        {
+            "name": "Botanist"
+        },
+        {
+            "name": "Boxer"
+        },
+        {
+            "name": "Brigmedic"
+        },
+        {
+            "name": "Captain"
+        },
+        {
+            "name": "CargoTechnician"
+        },
+        {
+            "name": "CBURN"
+        },
+        {
+            "name": "Chaplain"
+        },
+        {
+            "name": "Chef"
+        },
+        {
+            "name": "Chemist"
+        },
+        {
+            "name": "ChiefEngineer"
+        },
+        {
+            "name": "ChiefMedicalOfficer"
+        },
+        {
+            "name": "Clown"
+        },
+        {
+            "name": "Cluwne"
+        },
+        {
+            "name": "Detective"
+        },
+        {
+            "name": "DeathSquad"
+        },
+        {
+            "name": "ERTChaplain"
+        },
+        {
+            "name": "ERTEngineer"
+        },
+        {
+            "name": "ERTJanitor"
+        },
+        {
+            "name": "ERTLeader"
+        },
+        {
+            "name": "ERTMedical"
+        },
+        {
+            "name": "ERTSecurity"
+        },
+        {
+            "name": "Geneticist"
+        },
+		{
+            "name": "HeadOfPersonnel"
+        },
+        {
+            "name": "HeadOfSecurity"
+        },
+        {
+            "name": "HeadRevolutionary"
+        },
+        {
+            "name": "InitialInfected"
+        },
+        {
+            "name": "Janitor"
+        },
+        {
+            "name": "Lawyer"
+        },
+        {
+            "name": "Librarian"
+        },
+        {
+            "name": "MedicalDoctor"
+        },
+        {
+            "name": "MedicalIntern"
+        },
+        {
+            "name": "Mime"
+        },
+        {
+            "name": "Musician"
+        },
+        {
+            "name": "Nanotrasen"
+        },
+        {
+            "name": "Ninja"
+        },
+        {
+            "name": "NoId"
+        },
+        {
+            "name": "ParadoxClone"
+        },
+        {
+            "name": "Paramedic"
+        },
+        {
+            "name": "Passenger"
+        },
+        {
+            "name": "Pirate"
+        },
+        {
+            "name": "Prisoner"
+        },
+        {
+            "name": "Psychologist"
+        },
+        {
+            "name": "QuarterMaster"
+        },
+        {
+            "name": "Reporter"
+        },
+        {
+            "name": "ResearchAssistant"
+        },
+        {
+            "name": "ResearchDirector"
+        },
+        {
+            "name": "Revolutionary"
+        },
+        {
+            "name": "Roboticist"
+        },
+        {
+            "name": "Scientist"
+        },
+        {
+            "name": "SecurityCadet"
+        },
+        {
+            "name": "SecurityOfficer"
+        },
+        {
+            "name": "ServiceWorker"
+        },
+        {
+            "name": "ShaftMiner"
+        },
+        {
+            "name": "StationAi"
+        },
+        {
+            "name": "StationEngineer"
+        },
+        {
+            "name": "Sus"
+        },
+        {
+            "name": "Syndicate"
+        },
+        {
+            "name": "SyndicateCommander"
+        },
+        {
+            "name": "SyndicateCorpsman"
+        },
+        {
+            "name": "SyndicateOperative"
+        },
+        {
+            "name": "TechnicalAssistant"
+        },
+        {
+            "name": "Unknown"
+        },
+        {
+            "name": "Virologist"
+        },
+        {
+            "name": "Visitor"
+        },
+        {
+            "name": "Warden"
+        },
+        {
+            "name": "Wizard"
+        },
+        {
+            "name": "Zookeeper"
+        },
+        {
+            "name": "Zombie"
+        },
+        {
+            "name": "TramDriver"
+        },
+        {
+            "name": "OmuChiefEngineer"
+        },
+        {
+            "name": "ReactorEngineer"
+        },
+        {
+            "name": "OmuQuartermaster"
+        },
+        {
+            "name": "MailTechnician"
+        },
+        {
+            "name": "FactoryTechnician"
+        },
+        {
+            "name": "AssistantTechnician"
+        },
+        {
+            "name": "Dockmaster"
+        },
+        {
+            "name": "AwayTeam"
+        },
+        {
+            "name": "Shipbreaker"
+        },
+        {
+            "name": "Dockhand"
+        },
+        {
+            "name": "DockAssistant"
+        },
+        {
+            "name": "Magistrate"
+        },
+        {
+            "name": "OmuLawyer"
+        },
+        {
+            "name": "CorporateLiason"
+        },
+        {
+            "name": "ConsularOfficer"
+        },
+        {
+            "name": "NanotrasenRepresentative"
+        },
+        {
+            "name": "AdministrativeAssistant"
+        },
+        {
+            "name": "CommandMaid"
+        },
+        {
+            "name": "BlueshieldOfficer"
+        },
+        {
+            "name": "Sergeant"
+        },
+        {
+            "name": "OldHand"
+        },
+        {
+            "name": "Laureate"
+        },
+        {
+            "name": "SeniorPhysician"
+        },
+        {
+            "name": "HeadServant"
+        },
+        {
+            "name": "Trader"
+        },
+        {
+            "name": "OffDuty"
+        },
+        {
+            "name": "SecurityClown"
+        },
+        {
+            "name": "Justicar"
+        },
+        {
+            "name": "Guard"
+        },
+        {
+            "name": "PartyMaker"
+        },
+        {
+            "name": "Playwright"
+        },
+        {
+            "name": "RadioHost"
+        },
+        {
+            "name": "Surgeon"
+        },
+        {
+            "name": "Drone"
+        },
+        {
+            "name": "ExecutiveOfficer"
+        },
+        {
+            "name": "ShiftBoss"
+        },
+        {
+            "name": "ChiefSteward"
+        },
+        {
+          "name": "Custodii",
+          "delays":
+          [
+            [
+              2,
+              0.75,
+              0.75,
+              2,
+              0.75,
+              0.75
+            ]
+          ]
+        },
+        {
+          "name": "IARN",
+          "delays":
+          [
+            [
+              2,
+              0.75,
+              0.75,
+              2,
+              0.75,
+              0.75
+            ]
+          ]
+        },
+        {
+            "name": "CentcommIntern"
+        },
+        {
+            "name": "NanotrasenCareerTrainer"
+        },
+        {
+            "name": "IA_Eye"
+        },
+        {
+            "name": "IA_Pen"
+        },
+        {
+            "name": "IA_Text"
+        },
+        {
+            "name": "Direggtor"
+        },
+        {
+            "name": "CentcommJudicialAffairs"
+        },
+        {
+            "name": "CentcommInspector"
+        },
+        {
+            "name": "CentcommHOP"
+        },
+        {
+            "name": "CentcommToiletPaper"
+        },
+        {
+            "name": "CentcommSadFace"
+        },
+        {
+            "name": "CentcommMiddleFinger"
+        },
+        {
+            "name": "HECU"
+        }
+    ]
+}

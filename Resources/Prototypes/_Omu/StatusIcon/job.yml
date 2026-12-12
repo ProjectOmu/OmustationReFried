@@ -1,0 +1,415 @@
+## Central Command
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconDireggtor
+  icon:
+    sprite: &icon-rsi /Textures/_Omu/Interface/Misc/job_icons.rsi
+    state: Direggtor
+  jobName: job-name-centcomm-direggtor
+  allowSelection: false
+# CC-Standard
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNanotrasenCareerTrainer
+  icon:
+    sprite: *icon-rsi
+    state: NanotrasenCareerTrainer
+  jobName: job-name-nct
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommIntern
+  icon:
+    sprite: *icon-rsi
+    state: CentcommIntern
+  jobName: job-name-centcomm-intern
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommJudicialAffairs
+  icon:
+    sprite: *icon-rsi
+    state: CentcommJudicialAffairs
+  jobName: job-name-judicial-affairs
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommInspector
+  icon:
+    sprite: *icon-rsi
+    state: CentcommInspector
+  jobName: job-name-centcomm-inspector
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommHOP
+  icon:
+    sprite: *icon-rsi
+    state: CentcommHOP
+  jobName: job-name-centcomm-hop
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommToiletPaper
+  icon:
+    sprite: *icon-rsi
+    state: CentcommToiletPaper
+  allowSelection: false
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommSadFace
+  icon:
+    sprite: *icon-rsi
+    state: CentcommSadFace
+  allowSelection: false
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommMiddleFinger
+  icon:
+    sprite: *icon-rsi
+    state: CentcommMiddleFinger
+  allowSelection: false
+# CC-Internal Affairs
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommIAEye
+  icon:
+    sprite: *icon-rsi
+    state: IA_Eye
+  jobName: job-name-internal-affairs
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommIAPen
+  icon:
+    sprite: *icon-rsi
+    state: IA_Pen
+  jobName: job-name-internal-affairs
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCentcommIAText
+  icon:
+    sprite: *icon-rsi
+    state: IA_Text
+  jobName: job-name-internal-affairs
+# CC-Armed
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconHECU
+  icon:
+    sprite: *icon-rsi
+    state: HECU
+  jobName: job-name-hecu
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCustodii
+  icon:
+    sprite: *icon-rsi
+    state: Custodii
+  jobName: job-name-custodii
+  allowSelection: false
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconIARN
+  icon:
+    sprite: *icon-rsi
+    state: IARN
+  jobName: job-name-iarn
+  allowSelection: false
+## Civilian
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconOffDuty
+  icon:
+    sprite: *icon-rsi
+    state: OffDuty
+  jobName: job-name-offduty
+## Command
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconExecutiveOfficer
+  icon:
+    sprite: *icon-rsi
+    state: ExecutiveOfficer
+  jobName: job-name-xo
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconShiftOperationsBoss
+  icon:
+    sprite: *icon-rsi
+    state: ShiftBoss
+  jobName: job-name-sob
+  allowSelection: false # to avoid duplicates. OMU TODO: uncomment this when corrosponding rework is done
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconChiefSteward
+  icon:
+    sprite: *icon-rsi
+    state: ChiefSteward
+  jobName: job-name-cs
+## Dignitaries
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNanotrasenRepresentative
+  icon:
+    sprite: *icon-rsi
+    state: NanotrasenRepresentative
+  jobName: job-name-nanorep
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconAdminAssistant
+  icon:
+    sprite: *icon-rsi
+    state: AdministrativeAssistant
+  jobName: job-name-adminassistant
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCommandMaid
+  icon:
+    sprite: *icon-rsi
+    state: ChiefSteward
+  jobName: job-name-commandmaid
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconBlueshieldOfficer
+  icon:
+    sprite: *icon-rsi
+    state: BlueshieldOfficer
+  jobName: job-name-blueshield
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconMagistrate
+  icon:
+    sprite: *icon-rsi
+    state: Magistrate
+  jobName: job-name-magi
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconOmuLawyer
+  icon:
+    sprite: *icon-rsi
+    state: OmuLawyer
+  jobName: job-name-lawyer
+  allowSelection: false # to avoid duplicates. OMU TODO: uncomment this when corrosponding rework is done
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCorporateLiason
+  icon:
+    sprite: *icon-rsi
+    state: CorporateLiason
+  jobName: job-name-corporateliason
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconConsularOfficer
+  icon:
+    sprite: *icon-rsi
+    state: ConsularOfficer
+  jobName: job-name-consularofficer
+## Medical
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconSurgeon
+  icon:
+    sprite: *icon-rsi
+    state: Surgeon
+  jobName: job-name-surgeon
+## Production
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconOldHand
+  icon:
+    sprite: *icon-rsi
+    state: OldHand
+  jobName: job-name-oldhand
+# P-Manufacturing
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconOmuQuarterMaster
+  icon:
+    sprite: *icon-rsi
+    state: OmuQuartermaster
+  jobName: job-name-qm
+  allowSelection: false # to avoid duplicates. OMU TODO: uncomment this when corrosponding rework is done
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconFactoryTechnician
+  icon:
+    sprite: *icon-rsi
+    state: FactoryTechnician
+  jobName: job-name-factorytechnician
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconMailTechnician
+  icon:
+    sprite: *icon-rsi
+    state: MailTechnician
+  jobName: job-name-mailtechnician
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconAssistantTechnician
+  icon:
+    sprite: *icon-rsi
+    state: AssistantTechnician
+  jobName: job-name-assistanttechnician
+# P-Dockyard
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconDockmaster
+  icon:
+    sprite: *icon-rsi
+    state: Dockmaster
+  jobName: job-name-dockmaster
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconAwayTeam
+  icon:
+    sprite: *icon-rsi
+    state: AwayTeam
+  jobName: job-name-awayteam
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconShipbreaker
+  icon:
+    sprite: *icon-rsi
+    state: Shipbreaker
+  jobName: job-name-shipbreaker
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconDockhand
+  icon:
+    sprite: *icon-rsi
+    state: Dockhand
+  jobName: job-name-dockhand
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconDockAssistant
+  icon:
+    sprite: *icon-rsi
+    state: DockAssistant
+  jobName: job-name-dockassistant
+# P-Facilities
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconOmuChiefEngineer
+  icon:
+    sprite: *icon-rsi
+    state: OmuChiefEngineer
+  jobName: job-name-ce
+  allowSelection: false # to avoid duplicates. OMU TODO: uncomment this when corrosponding rework is done
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconReactorEngineer
+  icon:
+    sprite: *icon-rsi
+    state: ReactorEngineer
+  jobName: job-name-reactorengineer
+## Science
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconLaureate
+  icon:
+    sprite: *icon-rsi
+    state: Laureate
+  jobName: job-name-laureate
+## Security
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconSergeant
+  icon:
+    sprite: *icon-rsi
+    state: Sergeant
+  jobName: job-name-sergeant
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconJusticar
+  icon:
+    sprite: *icon-rsi
+    state: Justicar
+  jobName: job-name-justicar
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconGuard
+  icon:
+    sprite: *icon-rsi
+    state: Guard
+  jobName: job-name-guard
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconSecurityClown
+  icon:
+    sprite: *icon-rsi
+    state: SecurityClown
+  jobName: job-name-securityclown
+## Service
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconHeadServant
+  icon:
+    sprite: *icon-rsi
+    state: HeadServant
+  jobName: job-name-headservant
+# S-Entertainment
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconRadioHost
+  icon:
+    sprite: *icon-rsi
+    state: RadioHost
+  jobName: job-name-radiohost
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconPlaywright
+  icon:
+    sprite: *icon-rsi
+    state: Playwright
+  jobName: job-name-playwright
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconPartyMaker
+  icon:
+    sprite: *icon-rsi
+    state: PartyMaker
+  jobName: job-name-partymaker
+## Silicon
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconDrone
+  icon:
+    sprite: *icon-rsi
+    state: Drone
+  jobName: job-name-drone
+## Unaffiliated
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTrader
+  icon:
+    sprite: *icon-rsi
+    state: Trader
+  jobName: job-name-trader
