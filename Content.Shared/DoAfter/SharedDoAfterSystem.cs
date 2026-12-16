@@ -13,6 +13,8 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 using Robust.Shared.Timing;
 using Robust.Shared.Utility;
+//OMU addittions
+using Content.Shared._Omu.DoAfter;
 
 namespace Content.Shared.DoAfter;
 
@@ -265,6 +267,20 @@ public abstract partial class SharedDoAfterSystem : EntitySystem
             id = null;
             return false;
         }
+        //Omu start
+        if (args.Used is { } used)
+        {
+            var usedDelayEv = new DoAfterUsedDelayEvent(args.User);
+            RaiseLocalEvent(used, ref usedDelayEv);
+            if (usedDelayEv.Cancelled)
+            {
+                id = null;
+                return false;
+            }
+
+            args.Delay *= usedDelayEv.Multiplier;
+        }
+        //Omu end
 
         id = new DoAfterId(args.User, comp.NextId++);
         var doAfter = new DoAfter(id.Value.Index, args, GameTiming.CurTime);
