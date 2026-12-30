@@ -17,7 +17,6 @@ public sealed partial class CompoundStructureControlEntityComponent : Component
     /// </summary>
     [DataField]
     public Dictionary<ProtoId<PatternPrototype>, HashSet<Pattern>> PatternDic = new();
-
     public Dictionary<ProtoId<CompositTypePrototype>, int> DynamicLinkOfCompositStructTypeToBitarrayPos = new();
     public List<List<BitArray>> InternalMapOfExistance = new();
     public List<List<EntityUid?>> InternalMapOfExistanceEntityUids = new();
