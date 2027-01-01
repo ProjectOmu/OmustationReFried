@@ -7,7 +7,7 @@
 - type: entity
   id: WindoorPlasma
   parent: BasePlasmaWindoor
-  name: plasma windoor
+  name: phoron windoor # Omustation
   description: It's a pink window *and* a sliding door. Amazing!
 
 - type: entity

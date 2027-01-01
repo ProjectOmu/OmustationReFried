@@ -185,13 +185,13 @@
 - type: construction
   parent: BaseWindowDiagonal
   id: PlasmaWindowDiagonal
-  name: construction-recipe-plasma-window-diagonal
+  name: construction-recipe-phoron-window-diagonal # Omustation
   targetNode: plasmaWindowDiagonal
 
 - type: construction
   parent: BaseWindowDiagonal
   id: ReinforcedPlasmaWindowDiagonal
-  name: construction-recipe-reinforced-plasma-window-diagonal
+  name: construction-recipe-reinforced-phoron-window-diagonal # Omustation
   targetNode: reinforcedPlasmaWindowDiagonal
 
 - type: construction

@@ -101,7 +101,7 @@
       spawnGas: CarbonDioxide
 
 - type: entity
-  name: plasma gas miner
+  name: phoron gas miner # Omustation
   parent: GasMinerBase
   id: GasMinerPlasma
   components:

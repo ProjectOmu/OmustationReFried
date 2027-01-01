@@ -71,7 +71,7 @@
               amount: 3
               doAfter: 1
             - tag: PlasmaGlassShard
-              name: construction-graph-tag-plasma-glass-shard
+              name: construction-graph-tag-phoron-glass-shard # Omustation
               icon:
                 sprite: Objects/Materials/Shards/shard.rsi
                 state: shard1

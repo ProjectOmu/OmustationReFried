@@ -50,7 +50,7 @@
 - type: entity
   parent: WindoorAssembly
   id: WindoorAssemblyPlasma
-  name: plasma windoor assembly
+  name: phoron windoor assembly # Omustation
   description: It opens, it closes, and you can see through it! This one looks purp-, no, pink. Wait...
   components:
   - type: Sprite

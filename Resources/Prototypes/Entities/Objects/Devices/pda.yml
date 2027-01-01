@@ -1050,7 +1050,7 @@
   parent: BasePDA
   id: AtmosPDA
   name: atmos PDA
-  description: Still smells like plasma.
+  description: Still smells like phoron. # Omustation
   components:
   - type: Pda
     id: AtmosIDCard

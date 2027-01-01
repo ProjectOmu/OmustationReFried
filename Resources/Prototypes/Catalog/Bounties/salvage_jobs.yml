@@ -83,13 +83,13 @@
 - type: cargoBounty
   id: BountySalvageOrePlasma
   reward: 12500
-  description: bounty-description-salvage-ore-plasma
+  description: bounty-description-salvage-ore-phoron # Omustation
   group: SalvageJobTier2
   sprite:
     sprite: Objects/Materials/ore.rsi
     state: plasma
   entries:
-  - name: bounty-item-ore-plasma
+  - name: bounty-item-ore-phoron # Omustation
     amount: 45
     whitelist:
       tags:

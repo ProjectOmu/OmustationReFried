@@ -325,7 +325,7 @@
   parent: [BaseBrandedLighter]
   id: NanotrasenFlippo
   name: Nanotrasen Flippo
-  description: A navy blue luxury flippo, generally handed out to loyal heads of staff instead of a pay raise. Fueled with liquid plasma.
+  description: A navy blue luxury flippo, generally handed out to loyal heads of staff instead of a pay raise. Fueled with liquid phoron. # Omustation
   components:
   - type: Sprite
     sprite: Objects/Tools/Lighters/nanotrasen.rsi

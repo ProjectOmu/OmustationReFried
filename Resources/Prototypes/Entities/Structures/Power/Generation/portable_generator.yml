@@ -119,9 +119,9 @@
 
 - type: entity
   name: P.A.C.M.A.N.-type portable generator
-  description: |-
+  description: |- # Omustation
     A flexible backup generator for powering a variety of equipment.
-    Runs off solid plasma sheets and is rated for up to 30 kW.
+    Runs off solid phoron sheets and is rated for up to 30 kW.
   parent: PortableGeneratorSwitchableBase
   id: PortableGeneratorPacman
   suffix: Plasma, 30 kW

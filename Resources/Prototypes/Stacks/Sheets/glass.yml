@@ -15,14 +15,14 @@
 - type: stack
   parent: BaseSheetStack
   id: PlasmaGlass
-  name: stack-plasma-glass
+  name: stack-phoron-glass # Omustation
   icon: { sprite: /Textures/Objects/Materials/Sheets/glass.rsi, state: pglass }
   spawn: SheetPGlass1
 
 - type: stack
   parent: BaseSheetStack
   id: ReinforcedPlasmaGlass
-  name: stack-reinforced-plasma-glass
+  name: stack-reinforced-phoron-glass # Omustation
   icon: { sprite: /Textures/Objects/Materials/Sheets/glass.rsi, state: rpglass }
   spawn: SheetRPGlass1
 

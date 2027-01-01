@@ -1,7 +1,7 @@
 - type: entity
   parent: [BaseDeltaPressureReinforcedPlasma, BaseWindowStructure, BaseRCDResistant, StructureHealthBarrierStrong]
   id: ReinforcedPlasmaWindow
-  name: reinforced plasma window
+  name: reinforced phoron window # Omustation
   components:
   - type: Sprite
     sprite: Structures/Windows/window-plasma-reinf.rsi
@@ -70,7 +70,7 @@
 - type: entity
   parent: [BaseDeltaPressureReinforcedPlasmaQuarter, BaseWindowStructureDirectional, BaseRCDResistant, StructureHealthBarrier]
   id: PlasmaReinforcedWindowDirectional
-  name: directional reinforced plasma window
+  name: directional reinforced phoron window # Omustation
   components:
   - type: Sprite
     sprite: Structures/Windows/directional.rsi

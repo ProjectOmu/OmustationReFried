@@ -167,7 +167,7 @@
   abstract: true
   id: BaseVeinPlasma
   suffix: Plasma
-  description: An ore vein rich with plasma.
+  description: An ore vein rich with phoron. # Omustation
   components:
   - type: OreVein
     oreChance: 1.0

@@ -1,7 +1,7 @@
 - type: stack
   parent: BaseSheetStack
   id: Plasma
-  name: stack-plasma
+  name: stack-phoron # Omustation
   icon: { sprite: /Textures/Objects/Materials/Sheets/other.rsi, state: plasma }
   spawn: SheetPlasma1
 

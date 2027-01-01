@@ -76,8 +76,8 @@
 
 - type: reagent
   id: Plasma
-  name: reagent-name-plasma
-  desc: reagent-desc-plasma
+  name: reagent-name-phoron # Omustation
+  desc: reagent-desc-phoron # Omustation
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
   color: "#7e009e"

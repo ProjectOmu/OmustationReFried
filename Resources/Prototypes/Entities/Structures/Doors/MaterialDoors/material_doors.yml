@@ -68,7 +68,7 @@
 - type: entity
   parent: [ BaseMaterialDoorNavMap, StructureHealthDoorWeak ]
   id: PlasmaDoor
-  name: plasma door
+  name: phoron door # Omustation
   components:
   - type: Sprite
     sprite: Structures/Doors/MaterialDoors/plasma-door.rsi

@@ -177,10 +177,10 @@
 - type: entity
   parent: ChemistryEmptyVialSmall
   id: PlasmaChemistryVial
-  suffix: plasma
+  suffix: phoron # Omustation
   components:
   - type: Label
-    localizedLabel: reagent-name-plasma
+    localizedLabel: reagent-name-phoron # Omustation
   - type: Solution
     solution:
       reagents:

@@ -57,8 +57,8 @@
 - type: entity
   parent: [ SolarPanelBasePhysSprite, StructureHealthMachine ]
   id: SolarPanelPlasma
-  name: solar panel plasma
-  description: A few sheets of plasma glass that generate electricity when hit by photons.
+  name: solar panel phoron # Omustation
+  description: A few sheets of phoron glass that generate electricity when hit by photons. # Omustation
   components:
   - type: PowerSupplier
     supplyRampTolerance: 500
@@ -187,8 +187,8 @@
 - type: entity
   parent: [ SolarPanelBasePhysSprite, StructureHealthMachineFlimsy ]
   id: SolarPanelPlasmaBroken
-  name: plasma solar panel
-  description: A broken plasma solar panel.
+  name: phoron solar panel # Omustation
+  description: A broken phoron solar panel. # Omustation
   suffix: Broken
   components:
   - type: Sprite

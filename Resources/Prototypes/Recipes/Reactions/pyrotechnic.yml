@@ -24,7 +24,7 @@
     gas: Plasma
   - !type:PopupMessage
     visualType: LargeCaution
-    messages: [ "phlogiston-plasma-created" ]
+    messages: [ "phlogiston-phoron-created" ] # Omustation
     type: Pvs
   products:
     Phlogiston: 3

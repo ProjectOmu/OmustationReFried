@@ -19,7 +19,7 @@
 - type: tile
   id: FloorGlassPlasma
   parent: BaseStationTile
-  name: tiles-plasma-glass-floor
+  name: tiles-phoron-glass-floor # Omustation
   sprite: /Textures/Tiles/Glass/glass-plasma.png
   footstepSounds:
     collection: FootstepTile

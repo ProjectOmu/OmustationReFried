@@ -34,8 +34,8 @@
 
 - type: gas
   id: Plasma
-  name: gas-plasma
-  abbreviation: gas-plasma-abbreviation
+  name: gas-phoron # Omustation
+  abbreviation: gas-phoron-abbreviation # Omustation
   molarHeatCapacity: 200
   heatCapacityRatio: 1.7
   molarMass: 120

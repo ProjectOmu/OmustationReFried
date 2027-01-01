@@ -1207,8 +1207,8 @@
 - type: entity
   parent: BaseSign
   id: WarningPlasma
-  name: plasma waste sign
-  description: WARNING! Plasma flow tube. Ensure the flow is disengaged before working.
+  name: phoron waste sign # Omustation
+  description: WARNING! Phoron flow tube. Ensure the flow is disengaged before working. # Omustation
   components:
   - type: Sprite
     state: atmos_plasma
